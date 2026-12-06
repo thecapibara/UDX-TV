@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Цей репозиторій переїхав у монорепо [KFDX (KinoForge Digital Experience)](https://github.com/thecapibara/KFDX)!**
+> Активна розробка та нові релізи (`udx-tv-v*`) тепер у [`apps/udx-tv`](https://github.com/thecapibara/KFDX/tree/main/apps/udx-tv).
+> Завантажити найновіші збірки можна на **[KFDX Releases](https://github.com/thecapibara/KFDX/releases)**.
+
 # UDX-TV. — Ukrainian Smart TV Streaming Client
 
 <p align="center">
